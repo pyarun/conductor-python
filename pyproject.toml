@@ -33,7 +33,7 @@ astor = ">=0.8.1"
 shortuuid = ">=1.0.11"
 dacite = ">=1.8.1"
 deprecated = ">=1.2.14"
-cachetools = "==4.2.1"
+cachetools = ">=4.2.1"
 python-dateutil = "^2.8.2"
 
 [dependencies]
@@ -47,7 +47,7 @@ astor = ">=0.8.1"
 shortuuid = ">=1.0.11"
 dacite = ">=1.8.1"
 deprecated = ">=1.2.14"
-cachetools = "==4.2.1"
+cachetools = ">=4.2.1"
 python-dateutil = "^2.8.2"
 
 [tool.poetry.group.dev.dependencies]
